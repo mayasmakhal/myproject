@@ -1,0 +1,11 @@
+user:
+mayas@gmail.com
+pass:12345678
+---------------------
+adamin:
+admin@gmail.com
+pass:123456
+--------------------
+employee:
+marya@gmail.com
+pass:123456789
